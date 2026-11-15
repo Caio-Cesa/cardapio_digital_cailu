@@ -153,13 +153,13 @@ const COMBO_BEVERAGE_OPTIONS = [
     image: "img/logo-coca-cola.jpg",
     priceDelta: 0
   },
-  {
+  /*{
     id: "guarana-1l",
     name: "Guaraná Antarctica 1 Litro",
     description: "Garrafa 1 Litro bem geladinha",
     image: "img/logo-guarana.jpg",
     priceDelta: 0
-  }/*,
+  },
   {
     id: "2x-coca-lata",
     name: "2x Coca-Cola Lata 350ml (Normal)",
@@ -418,7 +418,7 @@ const PRODUCTS = [
         options: COMBO_BEVERAGE_OPTIONS
       }
     ]
-  },
+  },/*
   {
     id: "combo-smash-economico",
     category: "promocoes",
@@ -453,7 +453,7 @@ const PRODUCTS = [
         options: SMASH_ECONOMICO_DRINK_OPTIONS
       }
     ]
-  },
+  },*/
 
   // --- BURGERS ARTESANAIS ---
   {
@@ -586,7 +586,7 @@ const PRODUCTS = [
       { id: "Garrafa 600ml", name: "Garrafa 600ml", price: 10.00 }
     ]
   },
-  {
+  /*{
     id: "bebida-guarana-antarctica",
     category: "bebidas",
     name: "Guaraná Antarctica",
@@ -607,7 +607,7 @@ const PRODUCTS = [
       { id: "Lata 350ml", name: "Lata 350ml", price: 8.00 },
       { id: "Garrafa 1 Litro", name: "Garrafa 1 Litro", price: 10.00 }
     ]
-  },
+  },*/
   {
     id: "bebida-pepsi",
     category: "bebidas",
