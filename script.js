@@ -255,7 +255,7 @@ function renderCategories() {
 
   container.innerHTML = "";
 
-  CATEGORIES.forEach(category => {
+  CATEGORIES.filter(c => !c.hidden).forEach(category => {
     const li = document.createElement("li");
     const btn = document.createElement("button");
     btn.type = "button";
@@ -314,6 +314,8 @@ function renderProducts() {
 
   // Filtragem
   let filtered = PRODUCTS.filter(prod => {
+    // Produtos de categorias ocultas (hidden: true em CATEGORIES) não aparecem nem na busca
+    if (CATEGORIES.some(c => c.id === prod.category && c.hidden)) return false;
     const matchCategory = AppState.activeCategory === "all" || prod.category === AppState.activeCategory;
     const matchSearch = !isSearchActive ||
       prod.name.toLowerCase().includes(AppState.searchQuery.toLowerCase()) ||
@@ -357,7 +359,7 @@ function renderProducts() {
 
   // MODO CARROSSEL: Agrupa por categorias e cria esteiras horizontais deslizantes
   const categoriesToDisplay = AppState.activeCategory === "all"
-    ? CATEGORIES.filter(c => c.id !== "all")
+    ? CATEGORIES.filter(c => c.id !== "all" && !c.hidden)
     : CATEGORIES.filter(c => c.id === AppState.activeCategory);
 
   categoriesToDisplay.forEach(cat => {

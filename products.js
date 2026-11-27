@@ -116,7 +116,7 @@ function calculateDeliveryTier(distanceKm) {
 // Categorias do cardápio Cailu Burger
 const CATEGORIES = [
   { id: "all", name: "Todos", icon: "⭐" },
-  { id: "promocoes", name: "Combos Artesanais", icon: "🔥" },
+  { id: "promocoes", name: "Combos Artesanais", icon: "🔥", hidden: true }, // hidden: true = oculta a categoria inteira | false = volta a exibir
   { id: "artesanais", name: "Burgers Artesanais", icon: "🍔" },
   { id: "smash", name: "Smash Burgers", icon: "⚡" },
   { id: "bebidas", name: "Bebidas Geladas", icon: "🥤" },
@@ -583,10 +583,10 @@ const PRODUCTS = [
     sizes: [
       //{ id: "Pet 200ml", name: "Pet 200ml", price: 4.00, default: true },
       { id: "Lata 350ml", name: "Lata 350ml", price: 8.00, default: true },
-      { id: "Garrafa 600ml", name: "Garrafa 600ml", price: 10.00 }
+      //{ id: "Garrafa 600ml", name: "Garrafa 600ml", price: 10.00 }
     ]
   },
-  /*{
+  {
     id: "bebida-guarana-antarctica",
     category: "bebidas",
     name: "Guaraná Antarctica",
@@ -599,16 +599,16 @@ const PRODUCTS = [
     hasOptions: true,
     optionTypeLabel: "Versão do Guaraná",
     types: [
-      { id: "Normal", name: "Normal (Original)" },
+      //{ id: "Normal", name: "Normal (Original)" },
       { id: "Zero Açúcar", name: "Zero Açúcar" }
     ],
     sizes: [
-      { id: "Pet 200ml", name: "Pet 200ml", price: 4.00, default: true },
+      //{ id: "Pet 200ml", name: "Pet 200ml", price: 4.00, default: true },
       { id: "Lata 350ml", name: "Lata 350ml", price: 8.00 },
-      { id: "Garrafa 1 Litro", name: "Garrafa 1 Litro", price: 10.00 }
+      //{ id: "Garrafa 1 Litro", name: "Garrafa 1 Litro", price: 10.00 }
     ]
-  },*/
-  {
+  },
+  /*{
     id: "bebida-pepsi",
     category: "bebidas",
     name: "Pepsi",
@@ -628,7 +628,7 @@ const PRODUCTS = [
       { id: "Pet 200ml", name: "Pet 200ml", price: 4.00, default: true },
       //{ id: "Lata 350ml", name: "Lata 350ml", price: 8.00 }
     ]
-  },
+  },*/
   {
     id: "bebida-fanta",
     category: "bebidas",
@@ -646,6 +646,25 @@ const PRODUCTS = [
     ],
     sizes: [
       { id: "Lata 350ml", name: "Lata 350ml", price: 8.00, default: true }
+    ]
+  },
+  {
+    id: "bebida-sprite",
+    category: "bebidas",
+    name: "Sprite",
+    subtitle: "Escolha o tamanho",
+    description: "Refrigerante Sprite geladinho. Escolha o tamanho ideal para refrescar seu pedido.",
+    price: 4.00,
+    image: "img/logo-sprite.jpg",
+    badge: "Gelada",
+    serves: "A partir de 200ml",
+    hasOptions: true,
+    optionTypeLabel: "Versão da Fanta",
+    types: [
+      { id: "Sprite", name: "Sprite" }
+    ],
+    sizes: [
+      { id: "Pet 200ml", name: "Pet 200ml", price: 4.00, default: true }
     ]
   },
 
